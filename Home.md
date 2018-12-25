@@ -1,4 +1,4 @@
-##automatic-guide wiki
+## automatic-guide wiki
 
 Full example:
 
